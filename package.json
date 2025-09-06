@@ -1,0 +1,58 @@
+{
+  "name": "template-shadcn-vuejs",
+  "description": "Template essencial Vue.js + shadcn/ui com componentes básicos prontos para uso.",
+  "version": "1.0.0",
+  "author": {
+    "name": "João Vitor",
+    "email": "jvitorafb@gmail.com",
+    "url": "https://jvitor.tech"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JvitorAfb2004/template-shadcn-vuejs"
+  },
+  "homepage": "https://jvitor.tech",
+  "keywords": [
+    "vue",
+    "vuejs",
+    "javascript",
+    "shadcn",
+    "shadcn-vue",
+    "tailwind",
+    "template",
+    "components",
+    "ui",
+    "starter"
+  ],
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@selemondev/vue3-marquee": "^0.0.8",
+    "@vee-validate/zod": "^4.13.2",
+    "@vueuse/core": "^11.3.0",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.1.1",
+    "embla-carousel": "^8.3.0",
+    "embla-carousel-vue": "^8.6.0",
+    "lucide-vue-next": "^0.452.0",
+    "radix-vue": "^1.9.7",
+    "reka-ui": "^2.5.0",
+    "tailwind-merge": "^2.5.3",
+    "tailwindcss-animate": "^1.0.7",
+    "vee-validate": "^4.13.2",
+    "vue": "^3.5.12",
+    "vue-sonner": "^2.0.8",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.5",
+    "autoprefixer": "^10.4.19",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.1"
+  }
+}
